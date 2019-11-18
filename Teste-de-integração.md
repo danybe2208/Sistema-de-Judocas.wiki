@@ -1,4 +1,4 @@
-
+**@Testes de integração**
 public class ModelIntegrationTests {
 	private static DAO<Aluno> alunoDao;
 	private static Aluno aluno;
